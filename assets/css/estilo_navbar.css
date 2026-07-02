@@ -1,0 +1,172 @@
+/* ==========================================================================
+   7. Layout Principal del Sistema
+   ========================================================================== */
+
+.app-layout {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    background-color: #F4F4F5;
+}
+
+/* ==========================================================================
+   8. Menu Lateral / Navbar
+   ========================================================================== */
+
+.sidebar {
+    width: 280px;
+    min-height: 100vh;
+    background-color: #ffffff;
+    border-right: 1px solid #e4e4e7;
+    box-shadow: 8px 0 24px rgba(0, 0, 0, 0.04);
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    left: 0;
+    top: 0;
+}
+
+.sidebar-header {
+    padding: 28px 24px;
+    border-bottom: 1px solid #e4e4e7;
+}
+
+.sidebar-header h2 {
+    color: #7CCF35;
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.sidebar-header p {
+    color: #27272a;
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.sidebar-header span {
+    color: #71717a;
+    font-size: 0.82rem;
+    font-weight: 500;
+}
+
+.sidebar-menu {
+    padding: 20px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+}
+
+.sidebar-menu a {
+    color: #3f3f46;
+    text-decoration: none;
+    padding: 13px 14px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition: all 0.25s ease;
+    border: 1px solid transparent;
+}
+
+.sidebar-menu a:hover {
+    color: #18181b;
+    background-color: #f4fce8;
+    border-color: rgba(124, 207, 53, 0.25);
+}
+
+.sidebar-menu a.active {
+    color: #ffffff;
+    background-color: #6bba28;
+    box-shadow: 0 4px 12px rgba(107, 186, 40, 0.22);
+}
+
+.sidebar-menu .logout-link {
+    margin-top: auto;
+    color: #b91c1c;
+    background-color: #fff1f2;
+}
+
+.sidebar-menu .logout-link:hover {
+    color: #ffffff;
+    background-color: #dc2626;
+    border-color: #dc2626;
+}
+
+/* ==========================================================================
+   9. Contenido Principal
+   ========================================================================== */
+
+.main-content {
+    width: 100%;
+    min-height: 100vh;
+    margin-left: 280px;
+    padding: 32px;
+}
+
+.page-header {
+    background-color: #ffffff;
+    border: 1px solid #e4e4e7;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+}
+
+.page-header h1 {
+    color: #18181b;
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+.page-header p {
+    color: #71717a;
+    font-size: 0.95rem;
+}
+
+.content-card {
+    background-color: #ffffff;
+    border: 1px solid #e4e4e7;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+}
+
+/* ==========================================================================
+   10. Diseño Responsivo del Dashboard
+   ========================================================================== */
+
+@media (max-width: 768px) {
+    .app-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+        position: relative;
+        box-shadow: none;
+        border-right: none;
+        border-bottom: 1px solid #e4e4e7;
+    }
+
+    .sidebar-header {
+        padding: 22px 20px;
+    }
+
+    .sidebar-menu {
+        padding: 12px;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .page-header {
+        padding: 20px;
+    }
+}
